@@ -28,7 +28,3 @@ A Little Note
 Still learning, still experimenting, and figuring things out one project at a time.
 
 ---
-
-<p align="center">
-  <i>Thanks for stopping by ♡</i>
-</p>
