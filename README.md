@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Lilia ✦</h1><p align="center">
+<h1 align="center">Hi, I'm Lilia </h1><p align="center">
   <i>Learning, exploring, and making things work.</i>
 </p><br>---
 
