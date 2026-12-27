@@ -2,7 +2,6 @@
   <i>Learning, exploring, and making things work.</i>
 </p><br>---
 
-About Me
 
 Hi! I'm Lilia, a student interested in technology and how things work.
 
@@ -22,8 +21,6 @@ Currently Exploring
 - Arduino
 - Embedded Systems
 - Computer Vision
-
-A Little Note
 
 Still learning, still experimenting, and figuring things out one project at a time.
 
